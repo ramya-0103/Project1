@@ -1,0 +1,250 @@
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:'Poppins',sans-serif;
+}
+
+body{
+  background:black;
+  color:white;
+  overflow-x:hidden;
+}
+
+.hidden{
+  display:none !important;
+}
+
+/* Countdown */
+
+#countdown-screen{
+  height:100vh;
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
+  align-items:center;
+}
+
+#countdown-screen h1{
+  font-size:3rem;
+  margin-bottom:40px;
+  color:#ff4d88;
+}
+
+#countdown{
+  display:flex;
+  gap:20px;
+}
+
+.time-box{
+  background:rgba(255,255,255,0.1);
+  padding:20px;
+  border-radius:20px;
+  min-width:120px;
+  text-align:center;
+  box-shadow:0 0 20px rgba(255,0,100,0.5);
+}
+
+.time-box span{
+  font-size:3rem;
+  font-weight:bold;
+}
+
+/* Hero */
+
+.hero{
+  height:100vh;
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
+  align-items:center;
+  text-align:center;
+  padding:20px;
+}
+
+.hero h1{
+  font-size:4rem;
+  color:#ff4d88;
+  text-shadow:0 0 20px #ff4d88;
+}
+
+.hero h2{
+  margin-top:20px;
+  font-size:1.5rem;
+}
+
+button{
+  margin-top:30px;
+  padding:15px 30px;
+  border:none;
+  border-radius:40px;
+  background:#ff4d88;
+  color:white;
+  font-size:1rem;
+  cursor:pointer;
+  transition:0.3s;
+}
+
+button:hover{
+  transform:scale(1.1);
+  box-shadow:0 0 20px #ff4d88;
+}
+
+/* Gift */
+
+.gift-section{
+  text-align:center;
+  padding:100px 20px;
+}
+
+.gift-box{
+  font-size:8rem;
+  animation:float 2s infinite;
+}
+
+.gift-text{
+  font-size:2rem;
+  margin-top:20px;
+}
+
+@keyframes float{
+  0%{
+    transform:translateY(0);
+  }
+
+  50%{
+    transform:translateY(-20px);
+  }
+
+  100%{
+    transform:translateY(0);
+  }
+}
+
+/* Letter */
+
+.letter-section{
+  padding:100px 20px;
+  text-align:center;
+}
+
+.letter-section h2{
+  font-size:3rem;
+  margin-bottom:30px;
+}
+
+.letter{
+  max-width:700px;
+  margin:auto;
+  background:rgba(255,255,255,0.1);
+  padding:40px;
+  border-radius:20px;
+  line-height:2;
+  font-size:1.5rem;
+}
+
+/* Cards */
+
+.reasons{
+  padding:100px 20px;
+  text-align:center;
+}
+
+.cards{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+  gap:20px;
+  margin-top:50px;
+}
+
+.card{
+  background:rgba(255,255,255,0.1);
+  padding:30px;
+  border-radius:20px;
+  transition:0.3s;
+}
+
+.card:hover{
+  transform:translateY(-10px);
+  box-shadow:0 0 20px #ff4d88;
+}
+
+/* Final */
+
+.final-section{
+  height:100vh;
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
+  align-items:center;
+  text-align:center;
+}
+
+.final-section h1{
+  font-size:3rem;
+  color:#ff99bb;
+}
+
+/* Popup */
+
+.popup{
+  position:fixed;
+  top:0;
+  left:0;
+  width:100%;
+  height:100vh;
+  background:rgba(0,0,0,0.8);
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  z-index:999;
+}
+
+.popup-content{
+  background:#111;
+  padding:40px;
+  border-radius:20px;
+  text-align:center;
+  width:90%;
+  max-width:600px;
+}
+
+/* Hearts */
+
+.hearts::before{
+  content:"❤️ ❤️ ❤️ ❤️ ❤️";
+  position:fixed;
+  top:-100px;
+  width:100%;
+  animation:fall 10s linear infinite;
+  opacity:0.3;
+  font-size:2rem;
+}
+
+@keyframes fall{
+  0%{
+    transform:translateY(-100px);
+  }
+
+  100%{
+    transform:translateY(100vh);
+  }
+}
+
+/* Mobile */
+
+@media(max-width:768px){
+
+  .hero h1{
+    font-size:2.3rem;
+  }
+
+  .final-section h1{
+    font-size:2rem;
+  }
+
+  #countdown{
+    flex-direction:column;
+  }
+
+}
